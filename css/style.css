@@ -27,11 +27,11 @@
     .navbar .nav-link:hover{color:var(--primary);}    
     .social-icons a{color:var(--primary); margin-left:.75rem; transition:transform .2s ease;}
     .social-icons a:hover{transform:translateY(-2px);} 
-    .align-items-center img{
+    /* .align-items-center img{
  width: 140px;
  height: 100px;
-    }
-
+    } */
+.navbar-brand img { height: 50px; }
     /* Banner */
     .hero .carousel-item{height:80vh; min-height:500px; background-position:center; background-size:cover; position:relative;}
     .hero .overlay{position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.35));}
@@ -86,7 +86,7 @@
     /* Footer */
     footer{background:#fff; border-top:1px solid #eaeaea;}
     .footer-logo img{
-          width: 160px;
+          width: 140px;
           height: 100px;
     }
     /* Utilities */
